@@ -5,20 +5,18 @@ Built from **`tejapampana09/Student-Portal/mobile`** (`com.srmap.studentportal`)
 ## Download APK
 - **[Srmapi-Student-UI.apk](./Srmapi-Student-UI.apk)** — tap the file and click **Download raw file** (while signed into GitHub).
 
-## Build Details (v1.1.1 / versionCode 14)
+## Build Details (v1.1.1 / versionCode 15)
 - **App Name:** Student Portal
 - **Package ID:** `com.srmap.studentportal` *(zero `srmapi` references; installs separately from Play Store apps)*
 - **Source Code:** https://github.com/tejapampana09/Student-Portal/tree/main/mobile
 - **Floating Pill Bottom Dock:** `Home` · `Attendance` · `Capture` · `Timetable` · `More`
-- **New in v14:**
-  - **Poppins Font Globally:** Exact website `Poppins` (300–800) loaded across every screen, header, button & input
-  - **Glass Blur Top Nav Bar:** Native `BlurView` translucent top bar with `SRMAP PORTAL`, pulsing/spinning refresh, and emerald-ringed initials avatar
-  - **Floating Glass Pill Bottom Dock:** Native `BlurView` rounded pill with circular blue active icon badge
-  - **`More Features` Popup Sheet:** Exact website bottom-sheet (`Exams → Internals / Past Internals / Semester Results`, `CGPA Calculator`, `Academic Calendar`, `Hourly Attendance`, `Attendance History`, `Registered Subjects`, `Feedback`, plus `Student Profile` & `Settings`)
-  - **Website Attendance UI:** Overall attendance hero removed; grouped card with 4-row subject layout (`OD/ML`, `Safe bunks`, `Need +N classes`, `Simulate: Plan Bunks | Target %`, `Calculate Today`, `History`, `Sort`)
-  - **Website Timetable UI:** `Live Now` emerald banner with live countdown timer, `< Mon Tue Wed Thu Fri >` day strip with today dot, vertical slot cards with `NOW` / `Free` / past fade
-  - **Website Capture UI:** Centered monospace `A 1 2 3 4 5 6` code input, dark `#0F172A` Fingerprint **`MARK ATTENDANCE`** button, and `Today's Attendance` card
-- **Kept from v13:** Cleanly centered original logo (zero white halo), exact `#F2F6FF` light entry splash with breathing pulse, Home dashboard, and local class notification reminders (`Profile → On this device → Class reminders`)
+- **New in v15:**
+  - **Real Android Frosted Glass Blur Header & Dock:** Wired `BlurTargetView` + `blurMethod="dimezisBlurView"` so both `DashboardHeader` and `BottomBar` blur scrolling content natively on Android
+  - **Sleeker Top Nav Bar:** Tighter height (`54dp`), soft translucent slate scrim, subtle shadow & refined `SRMAP PORTAL` / `Student Cockpit` lockup with clean rounded Refresh & emerald-ringed initials avatar
+  - **Circular Bottom Dock Focus Badge:** Fixed the square active icon highlight on Android using a clipped circular `iconActiveBg` layer (`34×34`, `borderRadius: 17`, no `elevation` clipping bug); `Attendance` stays highlighted on `Hourly` and `History`
+  - **Unified Attendance / Hourly / History UI:** Added shared website-styled `SegmentTabs` (`Subjects | Hourly | History`) across `AttendanceScreen`, `HourlyScreen`, and `HistoryScreen`, and restyled `HistoryScreen`, `HourlyScreen`, and `SummaryCard` to match the website layout
+  - **Combined `Exams` Entry in More Sheet:** Collapsed `Internals`, `Past Internals`, and `Semester Results` into a single **Exams** row (removed redundant `Hourly Attendance` / `Attendance History` rows since they live inside `Attendance`) and renamed the `Marks` heading across all 4 exam screens to **Exams**
+- **Kept from v14/v13:** Poppins font globally, website Attendance/Timetable/Capture screens, cleanly centered original logo (zero white halo), exact `#F2F6FF` light entry splash with breathing pulse, Home dashboard, and local class notification reminders
 - **Android:** `minSdk 24` → `targetSdk 36` (`POST_NOTIFICATIONS`, `VIBRATE`, `RECEIVE_BOOT_COMPLETED`)
 - **Signature:** Verified (APK Signature Scheme v2)
-- **SHA-256:** `911b85a32d93a809db59cd4b0bbed42447ecd8ae7839e9250cf1d1866c6d8229`
+- **SHA-256:** `324a7937bb22a1ce9d7bc5c5ba930ca51e7c610b337ec25e30189f1cc2155c13`
