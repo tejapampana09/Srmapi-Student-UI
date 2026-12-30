@@ -5,18 +5,17 @@ Built from **`tejapampana09/Student-Portal/mobile`** (`com.srmap.studentportal`)
 ## Download APK
 - **[Srmapi-Student-UI.apk](./Srmapi-Student-UI.apk)** — tap the file and click **Download raw file** (while signed into GitHub).
 
-## Build Details (v1.1.1 / versionCode 21)
+## Build Details (v1.1.1 / versionCode 22)
 - **App Name:** Student Portal
 - **Package ID:** `com.srmap.studentportal` *(zero `srmapi` references; installs separately from Play Store apps)*
 - **Source Code:** https://github.com/tejapampana09/Student-Portal/tree/main/mobile
 - **Floating Pill Bottom Dock:** `Home` · `Capture` (Fingerprint) · `Attendance` · `More`
-- **New in v21:**
-  - **Full-Screen `9:16` Banner A Login:** Replaced the cropped landscape band with the full-bleed `9:16` blue-hour SRM University AP portrait (Banner A, seamless `#010F32` sky match, gentle Ken Burns breathing zoom, clean bottom contrast scrim)
-  - **Fixed Centered `Sign in →` Button:** Unpadded full-bleed SVG gradient clipped by outer rounded corners with crisp centered `Sign in` + inline arrow (no clipped white circle)
-  - **Keyboard Overlap Fix (Android Edge-to-Edge):** Measures root layout vs software keyboard height without double-padding, lifts the login sheet cleanly above the keyboard, compacts vertical spacing, and auto-scrolls on focus so `Password` & `Sign in` stay visible
-  - **1-Second Subject Attendance Hero (`Home`):** Removed `Overall attendance` from the top hero card and replaced it with `ZipSubjectHero` cycling subject-by-subject every `1s` with color-coded ring (`>=75%` mint, `65–74%` amber, `<65%` coral), code + counter pill, `present/conducted` status, and progress dots
-  - **More Transparent Glass Blur:** Kept real `25px` Dimezis Gaussian blur enabled on Android and lowered frosted veils (`~0.56` header + `~0.53` floating dock) for crisp translucent liquid glass
-- **Kept from v20/v19/v18/v17/v16:** Unified borderless status-bar + header scrim, animated slide-up login sheet, expanded rounded `Exams` cards, fixed duplicate `Updated` labels, uniform `30×30` gradient circle across all 4 dock tabs, on-device multi-account capture, `Registered Subjects` in Profile, `On this device` + `Sign out` in Settings, Poppins font globally, centered original logo, and `#F2F6FF` entry splash
+- **New in v22:**
+  - **Removed Top Navbar Reload Button:** Cleaner header (pull-to-refresh on screens still updates data)
+  - **Added 1-Tap Dark Mode Toggle (`Moon`/`Sun`) + Sign Out Button (`LogOut`):** Right in the top header next to your avatar, with a confirmation dialog before signing out
+  - **Real Persistent Dark Mode (Web Obsidian `#090D16`):** Saved across restarts via `preferences.theme`, switches status bar, frosted glass navbars, `More Features` sheet, and every screen's pre-built light/dark `StyleSheet`s cleanly without inverting white button text or blue primary buttons
+  - **Matched Navbar Colors:** Light mode uses `#F8FAFC` header scrim/feather + `#F8FAFC`/bright-white-rim dock matching the page tone seamlessly; dark mode uses `#090D16` header/dock scrim & feather over real `25px` Android blur
+- **Kept from v21/v20/v19/v18/v17/v16:** Full-screen `9:16` Banner A login with animated slide-up sheet, centered `Sign in →` button, edge-to-edge keyboard fix, 1s subject attendance hero ticker, expanded rounded `Exams` cards, fixed duplicate `Updated` labels, uniform `30×30` gradient circle dock tabs, on-device multi-account capture, `Registered Subjects` in Profile, `On this device` in Settings, Poppins font globally, centered original logo, and `#F2F6FF` entry splash
 - **Android:** `minSdk 24` → `targetSdk 36` (`POST_NOTIFICATIONS`, `VIBRATE`, `RECEIVE_BOOT_COMPLETED`)
 - **Signature:** Verified (APK Signature Scheme v2)
-- **SHA-256:** `3a25be4639cb809d70ff533ea00de140195675158a9a96f7e3f75a893c7de921`
+- **SHA-256:** `11715884b328eaeed55a78fa2bc15e9835a4e1090be7e739fd7a6346bf472c59`
