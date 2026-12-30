@@ -5,17 +5,16 @@ Built from **`tejapampana09/Student-Portal/mobile`** (`com.srmap.studentportal`)
 ## Download APK
 - **[Srmapi-Student-UI.apk](./Srmapi-Student-UI.apk)** — tap the file and click **Download raw file** (while signed into GitHub).
 
-## Build Details (v1.1.1 / versionCode 22)
+## Build Details (v1.1.1 / versionCode 23)
 - **App Name:** Student Portal
 - **Package ID:** `com.srmap.studentportal` *(zero `srmapi` references; installs separately from Play Store apps)*
 - **Source Code:** https://github.com/tejapampana09/Student-Portal/tree/main/mobile
 - **Floating Pill Bottom Dock:** `Home` · `Capture` (Fingerprint) · `Attendance` · `More`
-- **New in v22:**
-  - **Removed Top Navbar Reload Button:** Cleaner header (pull-to-refresh on screens still updates data)
-  - **Added 1-Tap Dark Mode Toggle (`Moon`/`Sun`) + Sign Out Button (`LogOut`):** Right in the top header next to your avatar, with a confirmation dialog before signing out
-  - **Real Persistent Dark Mode (Web Obsidian `#090D16`):** Saved across restarts via `preferences.theme`, switches status bar, frosted glass navbars, `More Features` sheet, and every screen's pre-built light/dark `StyleSheet`s cleanly without inverting white button text or blue primary buttons
-  - **Matched Navbar Colors:** Light mode uses `#F8FAFC` header scrim/feather + `#F8FAFC`/bright-white-rim dock matching the page tone seamlessly; dark mode uses `#090D16` header/dock scrim & feather over real `25px` Android blur
-- **Kept from v21/v20/v19/v18/v17/v16:** Full-screen `9:16` Banner A login with animated slide-up sheet, centered `Sign in →` button, edge-to-edge keyboard fix, 1s subject attendance hero ticker, expanded rounded `Exams` cards, fixed duplicate `Updated` labels, uniform `30×30` gradient circle dock tabs, on-device multi-account capture, `Registered Subjects` in Profile, `On this device` in Settings, Poppins font globally, centered original logo, and `#F2F6FF` entry splash
+- **New in v23:**
+  - **3D Portal Mark Intro (`feature/portal-3d-intro`):** Integrated the extruded 3D SVG logo animation docking directly into the Login header on signed-out cold launch, honoring reduced motion and saved theme, with caption width/spacing fixed so `Student Portal` & `SRM UNIVERSITY AP` never clip
+  - **Fixed White Screen After Login & Logout:** Set theme-matched `contentStyle` + root wrapper background on root `Stack`, `#010F32` on `(public)` stack, and `animation: 'none'` on auth guard switches so login and logout never flash white
+  - **Fixed Android `Poppins` Text Clipping Everywhere:** Awaited `useFonts()` via `SplashScreen.preventAutoHideAsync()` before laying out text (prevents narrow Roboto width caching), added `textBreakStrategy="simple"` + `android_hyphenationFrequency="none"` globally on custom `Text`, split `SRMAP` & `PORTAL` into sibling `<Text>` nodes, added `adjustsFontSizeToFit` on `More`, replaced `textTransform: 'uppercase'` with literal uppercase on `MARK ATTENDANCE` / `ATTENDANCE CODE` / `SUBMISSION STATUS`, stretched `RecordNote` empty text, and relaxed tight `letterSpacing` + added `flexShrink: 0` on `+ Add`, `Sign in`, and brand labels
+- **Kept from v22/v21/v20/v19:** Header Dark Mode toggle (`Moon`/`Sun`) + Sign Out (`LogOut`), reload button removed, real persistent obsidian `#090D16` dark mode, matched navbar colors over real `25px` Android blur, full-screen `9:16` Banner A login with animated slide-up sheet, edge-to-edge keyboard fix, 1s subject attendance hero ticker, expanded rounded `Exams` cards, on-device multi-account capture, and `Registered Subjects` in Profile
 - **Android:** `minSdk 24` → `targetSdk 36` (`POST_NOTIFICATIONS`, `VIBRATE`, `RECEIVE_BOOT_COMPLETED`)
 - **Signature:** Verified (APK Signature Scheme v2)
-- **SHA-256:** `11715884b328eaeed55a78fa2bc15e9835a4e1090be7e739fd7a6346bf472c59`
+- **SHA-256:** `8fa47074617b7c20201b97283c069888e6ac7da46e3b04db4b4150359d5a170b`
