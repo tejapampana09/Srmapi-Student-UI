@@ -5,16 +5,18 @@ Built from **`tejapampana09/Student-Portal/mobile`** (`com.srmap.studentportal`)
 ## Download APK
 - **[Srmapi-Student-UI.apk](./Srmapi-Student-UI.apk)** — tap the file and click **Download raw file** (while signed into GitHub).
 
-## Build Details (v1.1.1 / versionCode 23)
+## Build Details (v1.1.1 / versionCode 25)
 - **App Name:** Student Portal
 - **Package ID:** `com.srmap.studentportal` *(zero `srmapi` references; installs separately from Play Store apps)*
 - **Source Code:** https://github.com/tejapampana09/Student-Portal/tree/main/mobile
 - **Floating Pill Bottom Dock:** `Home` · `Capture` (Fingerprint) · `Attendance` · `More`
-- **New in v23:**
-  - **3D Portal Mark Intro (`feature/portal-3d-intro`):** Integrated the extruded 3D SVG logo animation docking directly into the Login header on signed-out cold launch, honoring reduced motion and saved theme, with caption width/spacing fixed so `Student Portal` & `SRM UNIVERSITY AP` never clip
-  - **Fixed White Screen After Login & Logout:** Set theme-matched `contentStyle` + root wrapper background on root `Stack`, `#010F32` on `(public)` stack, and `animation: 'none'` on auth guard switches so login and logout never flash white
-  - **Fixed Android `Poppins` Text Clipping Everywhere:** Awaited `useFonts()` via `SplashScreen.preventAutoHideAsync()` before laying out text (prevents narrow Roboto width caching), added `textBreakStrategy="simple"` + `android_hyphenationFrequency="none"` globally on custom `Text`, split `SRMAP` & `PORTAL` into sibling `<Text>` nodes, added `adjustsFontSizeToFit` on `More`, replaced `textTransform: 'uppercase'` with literal uppercase on `MARK ATTENDANCE` / `ATTENDANCE CODE` / `SUBMISSION STATUS`, stretched `RecordNote` empty text, and relaxed tight `letterSpacing` + added `flexShrink: 0` on `+ Add`, `Sign in`, and brand labels
-- **Kept from v22/v21/v20/v19:** Header Dark Mode toggle (`Moon`/`Sun`) + Sign Out (`LogOut`), reload button removed, real persistent obsidian `#090D16` dark mode, matched navbar colors over real `25px` Android blur, full-screen `9:16` Banner A login with animated slide-up sheet, edge-to-edge keyboard fix, 1s subject attendance hero ticker, expanded rounded `Exams` cards, on-device multi-account capture, and `Registered Subjects` in Profile
-- **Android:** `minSdk 24` → `targetSdk 36` (`POST_NOTIFICATIONS`, `VIBRATE`, `RECEIVE_BOOT_COMPLETED`)
+- **New in v25 (includes `origin/main` v24 navigation + cleanup merge):**
+  - **Android Home Screen Widget (`withHomeWidget`):** Native AppWidget showing next/live class, room number, holiday/break banner, and lowest attendance watch — long-press Home Screen → **Widgets** → **Student Portal** *(tap widget row in Settings to force-sync)*
+  - **Attendance Change Alerts:** Local high-priority notification whenever attendance refreshes with a newly marked absent or drops below 75% (toggleable in Settings)
+  - **Biometric App Lock (`expo-local-authentication`):** Fingerprint / face / screen-lock gate on dashboard open & after returning from background (>3s), with device PIN/pattern fallback and `USE_BIOMETRIC` enabled cleanly in the APK manifest
+  - **Holiday-aware Timetable & Reminders:** Detects official holidays plus Winter & Summer breaks from the academic calendar, pauses class reminders on those dates, hides `Live Now`, and shows clear holiday/break banners on Home & Timetable
+  - **Sign-in / Sign-out Navigation (`origin/main` v24):** Restores preferred tab on sign-in, goes straight to login on sign-out, and organizes `PortalIntro` cleanly under `features/intro/`
+- **Kept from v23/v22/v21/v20:** 3D extruded logo intro, zero white flashes on login/logout, global Android `Poppins` clipping fix, Header Dark Mode toggle (`Moon`/`Sun`) + Sign Out (`LogOut`), reload button removed, real persistent obsidian `#090D16` dark mode, matched glass navbars, full-screen `9:16` Banner A login, edge-to-edge keyboard fix, 1s subject hero ticker, expanded rounded `Exams` cards, and on-device multi-account capture
+- **Android:** `minSdk 24` → `targetSdk 36` (`POST_NOTIFICATIONS`, `USE_BIOMETRIC`, `VIBRATE`, `RECEIVE_BOOT_COMPLETED`)
 - **Signature:** Verified (APK Signature Scheme v2)
-- **SHA-256:** `8fa47074617b7c20201b97283c069888e6ac7da46e3b04db4b4150359d5a170b`
+- **SHA-256:** `44f6998f66927a28b49755808ebf128f4b4824c585b2ebbfaa1d6f792c51915a`
